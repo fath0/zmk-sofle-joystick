@@ -1,0 +1,13 @@
+config EYELASH_NICE_VIEW_CUSTOM_ART
+    bool "Custom art on the right-hand (peripheral) nice!view"
+    depends on SHIELD_NICE_VIEW && ZMK_DISPLAY && ZMK_DISPLAY_STATUS_SCREEN_CUSTOM
+    depends on ZMK_SPLIT && !ZMK_SPLIT_ROLE_CENTRAL
+    depends on !NICE_VIEW_WIDGET_STATUS
+    select LV_FONT_MONTSERRAT_16
+    select LV_USE_IMAGE
+    select LV_USE_CANVAS
+    help
+      Replaces the stock nice!view peripheral screen (balloon/mountain art)
+      with a copy that shows the images listed in src/nice_view/art.c.
+      Requires CONFIG_NICE_VIEW_WIDGET_STATUS=n so the stock screen is not
+      built alongside it.
