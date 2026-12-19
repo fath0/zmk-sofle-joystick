@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+# SPDX-License-Identifier: MIT
 config EYELASH_NICE_VIEW_CUSTOM_ART
     bool "Custom art on the right-hand (peripheral) nice!view"
     depends on SHIELD_NICE_VIEW && ZMK_DISPLAY && ZMK_DISPLAY_STATUS_SCREEN_CUSTOM
@@ -12,8 +12,6 @@ config EYELASH_NICE_VIEW_CUSTOM_ART
       with a copy that shows the images listed in src/nice_view/art.c.
       Requires CONFIG_NICE_VIEW_WIDGET_STATUS=n so the stock screen is not
       built alongside it.
-=======
-# SPDX-License-Identifier: MIT
 
 config EYELASH_DEBOUNCE_ADJUST
     bool "Runtime adjustable key debounce and Debounce +/- behaviors"
@@ -26,4 +24,3 @@ config EYELASH_DEBOUNCE_ADJUST
       zmk_debounce_update() and syncs it to the peripheral half. Also builds
       the zero-parameter eyelash,behavior-debounce-adjust behavior driver used
       by the Debounce +/- keys in the keymap.
->>>>>>> origin/main
