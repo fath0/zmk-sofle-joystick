@@ -9,6 +9,7 @@ if(CONFIG_EYELASH_NICE_VIEW_CUSTOM_ART)
     src/nice_view/bolt.c
     src/nice_view/art.c
   )
+endif()
 
 if(CONFIG_EYELASH_DEBOUNCE_ADJUST)
   target_sources(app PRIVATE
